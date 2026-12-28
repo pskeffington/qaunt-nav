@@ -32,3 +32,13 @@ Version 0.2.0. Milestone status is evidence-based. No hardware validation has oc
 
 - M05: at least 54 paired trials per arm; one-sided alpha 0.05; power 0.8 for a variance ratio of 2; GNSS/RTK reference retained; no autonomous flight or GNSS-denial functions.
 - M06: independent reimplementation of the models; agreement within the tolerances in validation/reproduction_report.csv; written sign-off.
+
+## Supplemental independent magnetometry review (2026-12-28)
+
+Gemini reviewed archive manifest revision `5fe480b13d12de92b11249576e9df4a340bd949d` without access to raw source contents. Three review passes produced candidate stationary-laboratory uncertainty and Allan-deviation utilities. The latest submitted suite was reported as 9/9 passing in the review conversation, but no execution log is retained here. Repository-level compatibility and independent reproduction remain unverified.
+
+- Candidate methods: covariance-aware standard uncertainty, correlation PSD validation, scalar magnitude uncertainty, one-sided ASD-to-ENBW conversion, and direct-field overlapping Allan deviation.
+- Outstanding corrections: reject asymmetric covariance before symmetrization, use dimensionally appropriate numerical tolerances, and verify linear-drift Allan deviation against its analytical value.
+- NumPy is already declared in `quant-uav-sensor/requirements.txt` (`numpy>=2.0`).
+- Candidate code is not integrated or released. Obtain a plain-text source snapshot and complete source-level review before integration.
+- M03 remains open under its existing criteria. M04 hardware validation has not started. No quantum advantage or measured hardware performance is established.
