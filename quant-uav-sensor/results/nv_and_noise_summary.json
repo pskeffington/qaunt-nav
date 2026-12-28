@@ -1,0 +1,52 @@
+{
+  "nv_axial_max_error_hz": 9.5367431640625e-07,
+  "nv_transverse_bias": [
+    {
+      "transverse_field_ut": 10.0,
+      "splitting_hz": 27.365780353546143,
+      "closed_form_max_error_hz": 0.0,
+      "quadratic_leading_term_hz": 27.365780568652312,
+      "apparent_axial_field_nt": 0.4882395680097867
+    },
+    {
+      "transverse_field_ut": 50.0,
+      "splitting_hz": 684.1443510055542,
+      "closed_form_max_error_hz": 1.430511474609375e-06,
+      "quadratic_leading_term_hz": 684.1445142163077,
+      "apparent_axial_field_nt": 12.20598638430581
+    },
+    {
+      "transverse_field_ut": 100.0,
+      "splitting_hz": 2736.5754475593567,
+      "closed_form_max_error_hz": 0.0,
+      "quadratic_leading_term_hz": 2736.578056865231,
+      "apparent_axial_field_nt": 48.823910631491735
+    }
+  ],
+  "tetrahedral_linear_estimator_50ut": {
+    "trials": 2000,
+    "truth_nt": 50000.0,
+    "mean_error_nt": -2.719143877413983e-05,
+    "rms_error_nt": 0.0008514475239809276,
+    "max_abs_error_nt": 0.0019821002952553728
+  },
+  "information_bounds": {
+    "analytic_std_hz": 240.67805451666328,
+    "two_point_fisher_std_hz": 240.67805451666325,
+    "uniform_sweep_fisher_std_hz": 367.22682379584984,
+    "monte_carlo_std_hz": 240.91396437709537,
+    "monte_carlo_trials": 400000,
+    "uniform_over_optimal": 1.5258010313126618
+  },
+  "allan_max_relative_deviation": 0.011575121647134257,
+  "repeatability_power": {
+    "min_n_per_arm_ratio_2": 54,
+    "min_n_per_arm_ratio_4": 15,
+    "power_n10_ratio_2": 0.2504184506712915
+  },
+  "environment": {
+    "python": "3.12.3",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  }
+}

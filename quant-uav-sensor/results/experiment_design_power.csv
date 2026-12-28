@@ -1,0 +1,11 @@
+hypothesis,effect,test,minimum_units,unit,power_at_minimum
+H1 noise-density threshold (NV module),true/threshold = 0.3,"one-sided chi-square, alpha 0.05, power 0.8",2,Welch averages (2K dof),0.9045721261384524
+H1 noise-density threshold (NV module),true/threshold = 0.5,"one-sided chi-square, alpha 0.05, power 0.8",5,Welch averages (2K dof),0.8933244666157537
+H1 noise-density threshold (NV module),true/threshold = 0.7,"one-sided chi-square, alpha 0.05, power 0.8",14,Welch averages (2K dof),0.8165498895839314
+H1 noise-density threshold (NV module),true/threshold = 0.9,"one-sided chi-square, alpha 0.05, power 0.8",145,Welch averages (2K dof),0.805646575443443
+H2 S-product comparison (alkali versus NV),eta ratio 2,"F(2K,2K), one-sided alpha 0.05, power 0.8",7,Welch averages per arm,
+H2 S-product comparison (alkali versus NV),eta ratio 1.41,"F(2K,2K), one-sided alpha 0.05, power 0.8",27,Welch averages per arm,
+H3 paired variance-ratio test (quantum versus classical),variance ratio 2.0,"F(n-1,n-1), one-sided alpha 0.05, power 0.8",54,trials per arm,0.8046448107742938
+H3 paired variance-ratio test (quantum versus classical),variance ratio 4.0,"F(n-1,n-1), one-sided alpha 0.05, power 0.8",15,trials per arm,0.8083231447633774
+H4 environment-variance dominance,environment/sensor variance ratio 5.0,"F(n-1,n-1), one-sided alpha 0.05, power 0.8",12,trials per arm,0.8221239763214859
+H4 environment-variance dominance,environment/sensor variance ratio 10.0,"F(n-1,n-1), one-sided alpha 0.05, power 0.8",7,trials per arm,0.8370398321957555

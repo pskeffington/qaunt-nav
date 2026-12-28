@@ -1,0 +1,5 @@
+scenario,architecture,trials,map_survey_error_nt,bias_sd_nt,diurnal_sd_nt,platform_sd_nt,pf_rms_m_mean,pf_rms_m_sd,ins_only_rms_m_mean
+base_corrected_calibrated,rb87_scalar,40,0.1,0.032,0.05,0.2,9.620202297887557,2.169055250600299,14.34632908316684
+base_corrected_calibrated,nv_scalar,40,0.1,0.0206,0.05,0.2,9.596276766314663,2.1495623934893207,14.34632908316684
+base_corrected_calibrated,fluxgate_total_field,40,0.1,0.042,0.05,0.2,9.631148509417391,2.1543328286695713,14.34632908316684
+base_corrected_calibrated,fluxgate_vector_att1e-5,40,0.1,0.042,0.05,0.2,13.956818176713664,7.07814972160606,14.34632908316684

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "calibration-v1",
+  "title": "Calibration record (schema version calibration-v1)",
+  "type": "object",
+  "required": ["schema_version", "calibration_id", "sensor_id", "architecture", "procedure_id", "reference_instrument", "valid_from_utc", "valid_to_utc", "residual_std_t", "parameters", "config_sha256"],
+  "properties": {
+    "schema_version": {"const": "calibration-v1"},
+    "calibration_id": {"type": "string", "minLength": 1},
+    "sensor_id": {"type": "string", "minLength": 1},
+    "architecture": {"type": "string", "minLength": 1},
+    "procedure_id": {"type": "string", "minLength": 1},
+    "reference_instrument": {"type": "string", "minLength": 1},
+    "valid_from_utc": {"type": "string"},
+    "valid_to_utc": {"type": "string"},
+    "residual_std_t": {"type": "number", "minimum": 0},
+    "parameters": {"type": "object"},
+    "config_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  },
+  "additionalProperties": false
+}

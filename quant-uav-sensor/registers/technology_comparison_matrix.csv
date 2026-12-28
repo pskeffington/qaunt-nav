@@ -1,0 +1,11 @@
+criterion,nv_ensemble_scalar,alkali_earth_field_scalar,zero_field_svo_reference,potassium_scalar_reference,evidence
+Operating field regime,Earth field natively with Zeeman splitting of about 1.4 MHz at 50 uT,Earth field scalar mode non-SERF,Near-zero field usable below about 2 nT background,Earth field 15 to 120 uT range,E
+Field nulling or shielding,Not required,Not required in scalar mode,Required by coils or shields,Not required,E
+Heating and temperature control,Sensor needs none; laser heating must be managed,Required cell heating in the 1 to 2 W class,Required,Not quantified in this release,E and I
+Best verified sensitivity,0.9 pT/sqrt(Hz) ac lab; 2.6 to 6 pT/sqrt(Hz) DC lab; 344 pT/sqrt(Hz) portable,1 pT/sqrt(Hz) in the 150 g class,15 fT/sqrt(Hz) vendor dual-axis,0.2 pT/sqrt(Hz) at 1 Hz vendor,E
+Verified size weight and power,No verified portable NV module in this review,150 g and 2 W (QTFM); 230 g and 1 to 2 W (MFAM),5 W total and 563 cm3 electronics,1.0 kg and 12 W,E
+Dominant thermal mechanism,D(T) cancels in dual-transition readout; strain E(T) remains (about 41 nT/K at 50 uT for sample S8),Larmor frequency fixed by atomic constants; amplitude and light shifts vary with temperature (not quantified),Null-field residual and cell temperature (not quantified),Vendor absolute accuracy plus or minus 0.1 nT,E P and I
+Photon or optical economy,Model: about 7e16 detected photons/s per 1 pT/sqrt(Hz) at Gamma/C = 1e7 Hz under nominal chain,Not quantified in this release,Not quantified in this release,Not quantified in this release,A
+Calibration requirement,Zero-field splitting 2E must be calibrated and strain drift tracked,Absolute scalar reference set by atomic constants; light-shift corrections,Nulling calibration per placement,Vendor calibration,I
+UAV operability preliminary,Primary research track candidate; SWaP unverified,Primary track candidate; closest verified SWaP to target,Excluded from flight track; laboratory reference only,Classical reference; exceeds mass and power targets,I
+Evidence level,Laboratory benchmarks; no airborne NV data retrieved,Commercial Earth-field scalars plus laboratory benchmarks,Vendor specifications only,Vendor and publication data,E

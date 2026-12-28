@@ -1,0 +1,15 @@
+id,risk,likelihood,impact,mitigation,gate,milestone
+R01,Platform interference remains above 0.1 nT after compensation,high,high,standoff of 2 m or more plus current regression; characterize per configuration,platform map residual at most 0.1 nT,M04 and M05
+R02,NV photon budget exceeds 5 W for the required linewidth and contrast,high,high,optimize Gamma and C; verify collection efficiency; use primary alkali track as fallback,measured eta and power at operating point,M04
+R03,Strain drift produces nanotesla errors with diamond-to-diamond variation,high,high,in-situ zero-field calibration; 9 to 25 mK temperature stability or modelled E(T),residual at most 1 nT over 0 to 50 C,M04
+R04,Vector readout corrupted by attitude error,high,medium,use total-field measurement; attitude knowledge at 2e-5 rad if vector is required,attitude error budget,M05
+R05,Mass of either head exceeds 100 g,high,medium,integrated housing; mass tracking by subsystem; waiver process,vendor-quoted mass at G-M02,M02
+R06,Cell heater power and thermal lag exceed budget for alkali head,medium,medium,measure thermal conductance; thermal isolation design,heater power at operating temperature,M04
+R07,Export-control classification restricts procurement or collaboration,medium,high,export compliance review before procurement,written classification,M02
+R08,Aviation approvals delay or constrain flight testing,medium,high,operations plan and regulatory review before M05,written approval,M05
+R09,Green laser exposure hazard,medium,high,enclosure; interlocks; IEC 60825-1 classification,safety sign-off,M04
+R10,Repeatability design underpowered (10 trials per arm),high,medium,at least 54 trials per arm; pre-registration,protocol approval,M05
+R11,Patent freedom-to-operate not established,medium,high,counsel review of families in M00 Section 7,written opinion,M02
+R12,Timestamp misalignment above 1 ms,low,medium,PPS-disciplined timing chain; calibration of latency,measured alignment,M04
+R13,Quantum-advantage claim unsupported by sensor-level data,medium,high,H3 criteria; ablation; pre-registration,statistical report,M05
+R14,Vendor pricing or availability breaks 500 USD target,medium,medium,RFQs to at least two vendors per item; alternates,cost quote set,M02

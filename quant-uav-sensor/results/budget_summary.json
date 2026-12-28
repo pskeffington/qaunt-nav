@@ -1,0 +1,80 @@
+{
+  "mixed_field_splitting": [
+    {
+      "axial_field_ut": 5.0,
+      "transverse_field_ut": 45.0,
+      "exact_splitting_hz": 280250.0350689888,
+      "approximation_hz": 280250.0621268003,
+      "relative_difference": -9.654881538700977e-08
+    },
+    {
+      "axial_field_ut": 20.0,
+      "transverse_field_ut": 40.0,
+      "exact_splitting_hz": 1120998.0569620132,
+      "approximation_hz": 1120998.1424727323,
+      "relative_difference": -7.628087494992997e-08
+    },
+    {
+      "axial_field_ut": 50.0,
+      "transverse_field_ut": 0.0,
+      "exact_splitting_hz": 2802495.1424045563,
+      "approximation_hz": 2802495.142404927,
+      "relative_difference": -1.3222756223285614e-13
+    },
+    {
+      "axial_field_ut": 1.0,
+      "transverse_field_ut": 50.0,
+      "exact_splitting_hz": 56054.07134103775,
+      "approximation_hz": 56054.07802290228,
+      "relative_difference": -1.1920389675346144e-07
+    },
+    {
+      "axial_field_ut": 0.0,
+      "transverse_field_ut": 50.0,
+      "exact_splitting_hz": 684.1443510055542,
+      "approximation_hz": 684.1445142163077,
+      "relative_difference": -2.385618098621478e-07
+    }
+  ],
+  "thermal": {
+    "single_line_drift_t_per_k": 2.6476406284267876e-06
+  },
+  "vapor_cell": {
+    "rb87_larmor_hz_at_earth_field": 350311.89280061587,
+    "rb87_spin_exchange_rate_per_s": 5931.136497764354,
+    "rb87_serf_crossover_nt": 134.73274975411996,
+    "earth_field_over_crossover": 371.10502154262656
+  },
+  "platform": {
+    "loop_moment_a_m2": 0.11249999999999999,
+    "on_axis_at_0p4m_nt": 351.5624999999999,
+    "standoff_m": {
+      "10.0_nt": 1.3103706971044482,
+      "2.0_nt": 2.240702373278582,
+      "1.0_nt": 2.823108086643085,
+      "0.1_nt": 6.082201995573399
+    },
+    "earth_gradient_nt_per_m": 0.023544184586407158,
+    "attitude_angle_for_1nt_rad": 2e-05
+  },
+  "hover": {
+    "hover_penalty_ideal": 0.07592983042575785,
+    "hover_penalty_linear": 0.050000000000000044,
+    "flight_time_ideal_min": 18.5885728180673,
+    "flight_time_linear_min": 19.047619047619047
+  },
+  "allocation_totals": {
+    "alkali_scalar": {
+      "power_w": 2.8,
+      "mass_g": 100.0,
+      "volume_cm3": 90.0,
+      "cost_usd": 500.0
+    },
+    "nv_primary": {
+      "power_w": 3.7,
+      "mass_g": 95.0,
+      "volume_cm3": 87.0,
+      "cost_usd": 480.0
+    }
+  }
+}

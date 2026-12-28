@@ -1,0 +1,5 @@
+architecture,mass_g,mass_target_g,mass_status,power_w,power_target_w,power_status,noise_rms_10Hz_pt,noise_density_pt_per_rthz,noise_target_pt_per_rthz,noise_status,survey_uncertainty_nt,survey_status,verification
+rb87_scalar_qtfm_class,150.0,100.0,FAIL,2.0,2.0,PASS,3.1622776601683795,1.0,32.0,PASS,0.7627221863759722,FAIL,MANUFACTURER_SPEC or DERIVED or ESTIMATE per architecture/component_register.csv
+nv_ensemble_scalar,95.0,100.0,PASS,2.0,2.0,PASS,43.323203944306805,13.700000000000001,32.0,PASS,0.7406705745471465,FAIL,MANUFACTURER_SPEC or DERIVED or ESTIMATE per architecture/component_register.csv
+fluxgate_vector_mag3_class,100.0,100.0,PASS,0.45,2.0,PASS,37.94733192202055,12.0,32.0,PASS,5.076567738147498,FAIL,MANUFACTURER_SPEC or DERIVED or ESTIMATE per architecture/component_register.csv
+fluxgate_total_field_mag3_class,100.0,100.0,PASS,0.45,2.0,PASS,37.94733192202055,12.0,32.0,PASS,0.8783734968679326,FAIL,MANUFACTURER_SPEC or DERIVED or ESTIMATE per architecture/component_register.csv

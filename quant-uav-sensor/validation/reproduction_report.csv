@@ -1,0 +1,38 @@
+check_id,quantity,original_source,original_value,reproduced_value,relative_difference,tolerance,status,note
+R01,maximum Lorentzian slope times FWHM,analytic 3*sqrt(3)/4,1.299038105676658,1.299038105676658,0.0,1e-07,PASS,
+R02,"shot-noise bound prefactor (two-point Fisher, numerical derivative)",M01 closed form,240.67805451666328,240.6780545646097,1.9921396300775706e-10,0.0001,PASS,
+R03,uniform sweep penalty over optimal slope design,results/nv_and_noise_summary.json,1.5258010313126618,1.525801030999011,2.0556458841114472e-10,0.002,PASS,independent numerical Fisher information
+R04,"NV axial splitting closed form versus exact diagonalisation (max error, Hz)",results/nv_axial_exact_vs_analytic.csv,9.5367431640625e-07,1.430511474609375e-06,0.5,0.0,PASS,absolute criterion: independent maximum error below 1e-3 Hz
+R05,apparent axial bias from a 50 uT transverse field (nT),results/nv_transverse_bias.csv,12.20598638430581,12.205986392813179,6.969833296227149e-10,0.001,PASS,
+R06,tetrahedral magnitude estimator RMS error (pT) with exact transition frequencies,results/nv_and_noise_summary.json,0.8514475239809276,0.8535234509201823,0.0024381149522272097,0.15,PASS,"independent exact diagonalisation; different seed and sample size, so statistical agreement expected"
+R07,"strain-induced NV field error per kelvin at 50 uT, E = 4 MHz (nT/K)",results/nv_strain_thermal_budget.csv,40.7436789752832,40.7436789752832,0.0,0.001,PASS,free-electron gamma as in M01
+R08,single-line D(T) apparent field per kelvin (uT/K),results/budget_summary.json,2.6476406284267875,2.6476406284267875,0.0,0.001,PASS,
+R09,"electrical power for 1 pT/rtHz, narrow line, nominal chain (W)",results/photon_budget_required_power.csv,0.2978278190816245,0.2978278190816245,0.0,0.001,PASS,
+R10,"electrical power for 1 pT/rtHz, moderate line, nominal chain (W)",results/photon_budget_required_power.csv,31.47315601646357,31.473156016463577,2.2576151415778455e-16,0.001,PASS,
+R11-mems_6mm3_example,"projection-noise bound with Cs gamma (fT/rtHz), v0.1.0 basis",results/vapor_cell_projection_noise.csv,18.54768130099449,18.54768130099449,0.0,1e-06,PASS,
+R12-mems_6mm3_example,"projection-noise bound with Rb-87 gamma (fT/rtHz), corrected basis",results/vapor_cell_projection_noise.csv,18.54768130099449,9.273840650497245,0.5,1e-06,CORRECTED,species gamma corrected; Rb-87 gamma is about twice Cs gamma
+R11-one_cm3_example,"projection-noise bound with Cs gamma (fT/rtHz), v0.1.0 basis",results/vapor_cell_projection_noise.csv,0.4543235509919736,0.4543235509919736,0.0,1e-06,PASS,
+R12-one_cm3_example,"projection-noise bound with Rb-87 gamma (fT/rtHz), corrected basis",results/vapor_cell_projection_noise.csv,0.4543235509919736,0.2271617754959868,0.5,1e-06,CORRECTED,species gamma corrected; Rb-87 gamma is about twice Cs gamma
+R11-dang2010_volume_example,"projection-noise bound with Cs gamma (fT/rtHz), v0.1.0 basis",results/vapor_cell_projection_noise.csv,0.06772655625314299,0.06772655625314299,0.0,1e-06,PASS,
+R12-dang2010_volume_example,"projection-noise bound with Rb-87 gamma (fT/rtHz), corrected basis",results/vapor_cell_projection_noise.csv,0.06772655625314299,0.03386327812657149,0.5,1e-06,CORRECTED,species gamma corrected; Rb-87 gamma is about twice Cs gamma
+R13,SERF crossover field for Rb-87 (nT),results/budget_summary.json,134.73274975411996,134.73274975411996,0.0,0.001,PASS,sigma and density are assumptions
+R14,"on-axis dipole field at 0.4 m from 20 A, 75 mm loop (nT)",results/budget_summary.json,351.5624999999999,351.5624999999999,0.0,1e-09,PASS,
+R15,"square-loop Biot-Savart field at 0.4 m (nT), quadrature",results/platform_biot_savart_check.csv,345.47633976308117,345.47633051874425,2.6758234526161206e-08,0.005,PASS,independent adaptive quadrature over four edges
+R16-10.0nT,on-axis standoff for 10.0 nT residual (m),results/budget_summary.json,1.3103706971044482,1.3103706971044482,0.0,1e-09,PASS,
+R16-2.0nT,on-axis standoff for 2.0 nT residual (m),results/budget_summary.json,2.240702373278582,2.240702373278582,0.0,1e-09,PASS,
+R16-1.0nT,on-axis standoff for 1.0 nT residual (m),results/budget_summary.json,2.823108086643085,2.823108086643085,0.0,1e-09,PASS,
+R16-0.1nT,on-axis standoff for 0.1 nT residual (m),results/budget_summary.json,6.082201995573399,6.082201995573399,0.0,1e-09,PASS,
+R17,Earth main-field radial gradient (nT/m),results/budget_summary.json,0.023544184586407158,0.023544184586407158,0.0,0.0001,PASS,
+R18,vector error from 0.1 degree attitude error at 50 uT (nT),results/attitude_vector_error.csv,87.26646259971648,87.26641829491545,5.076956221521067e-07,0.001,PASS,
+R19,hover power penalty for 0.1 kg on 2 kg,results/budget_summary.json,0.07592983042575785,0.07592983042575785,0.0,1e-09,PASS,
+R20,"variance-ratio power at n = 10 per arm, ratio 2",results/repeatability_power.csv,0.2504184506712915,0.2504184506712915,0.0,0.001,PASS,
+R21,minimum trials per arm for ratio 2 at 80 percent power,results/nv_and_noise_summary.json,54.0,54.0,0.0,0.0,PASS,
+R22,sensor noise for 0.1 nT rms over 10 Hz (pT/rtHz),results/sensor_requirement_conversion.csv,31.622776601683793,31.622776601683793,0.0,1e-06,PASS,
+R23,NV free-electron versus literature gamma bias at 50 uT (nT),results/uncalibrated_scale_risks.csv,12.003471148525069,12.003471148525069,0.0,0.001,PASS,new in v0.2.0: M01 used free-electron g only
+R24,Cs Landé versus measured gamma offset at 50 uT (nT),results/uncalibrated_scale_risks.csv,64.5,64.58194715255328,0.0012704984891981912,0.005,PASS,new in v0.2.0: measured gamma 3.4986 Hz/nT (arXiv physics/0412011)
+R25,overlapping Allan deviation worst relative deviation from eta/sqrt(2 tau),results/nv_and_noise_summary.json,0.011575121647134257,0.011575121647134257,0.0,0.001,PASS,"same statistic, independent algorithm (cumulative sums); seed differs from M01 run so tolerance is statistical"
+R26,"equatorial dead-zone fraction, horizontal mount, 60 deg inclination (analytic at zero attitude versus plus or minus 5 deg simulation)",results/dead_zone_fractions.csv,0.15762,0.15674784771502975,0.005533259008820307,0.02,PASS,analytic (2/pi) asin(sin 7 deg / cos 60 deg); attitude envelope changes the fraction slightly
+R27-rb87_scalar_qtfm_class,root-sum-square of listed terms equals TOTAL_RSS (nT),architecture/uncertainty_budget.csv,0.7627221863759722,0.7627221863759722,0.0,1e-06,PASS,
+R27-nv_ensemble_scalar,root-sum-square of listed terms equals TOTAL_RSS (nT),architecture/uncertainty_budget.csv,0.7406705745471465,0.7406705745471465,0.0,1e-06,PASS,
+R27-fluxgate_vector_mag3_class,root-sum-square of listed terms equals TOTAL_RSS (nT),architecture/uncertainty_budget.csv,5.076567738147498,5.076567738147498,0.0,1e-06,PASS,
+R27-fluxgate_total_field_mag3_class,root-sum-square of listed terms equals TOTAL_RSS (nT),architecture/uncertainty_budget.csv,0.8783734968679326,0.8783734968679326,0.0,1e-06,PASS,

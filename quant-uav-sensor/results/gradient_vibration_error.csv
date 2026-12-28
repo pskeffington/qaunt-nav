@@ -1,0 +1,7 @@
+case,gradient_nt_per_m,displacement_mm,apparent_error_pt
+earth_main_field,0.023544184586407158,0.1,0.002354418458640716
+earth_main_field,0.023544184586407158,1.0,0.02354418458640716
+local_10_nt_per_m,10.0,0.1,1.0
+local_10_nt_per_m,10.0,1.0,10.000000000000002
+local_100_nt_per_m,100.0,0.1,10.0
+local_100_nt_per_m,100.0,1.0,100.0

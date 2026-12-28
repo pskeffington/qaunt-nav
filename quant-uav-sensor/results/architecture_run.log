@@ -1,0 +1,46 @@
+{
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "python": "3.12.3",
+  "nv_consistency": {
+    "single_line_t_per_rthz": 4.580622666295022e-12,
+    "with_hyperfine_t_per_rthz": 1.3741867998885065e-11,
+    "stored_t_per_rthz": 1.37e-11,
+    "relative_difference": -0.003046747275440409
+  },
+  "summary": {
+    "rb87_scalar_qtfm_class": {
+      "rss_nt": 0.7627221863759722,
+      "monte_carlo_rms_nt": 0.7614667818284337,
+      "monte_carlo_p95_nt": 1.4908829045322975,
+      "architecture_only_rss_nt": 0.28573612580516183,
+      "common_allowance_nt": 0.0,
+      "meets_0p1_nt": false
+    },
+    "nv_ensemble_scalar": {
+      "rss_nt": 0.7406705745471465,
+      "monte_carlo_rms_nt": 0.7385819206760504,
+      "monte_carlo_p95_nt": 1.4466801115869456,
+      "architecture_only_rss_nt": 0.22021103514583462,
+      "common_allowance_nt": 0.0,
+      "meets_0p1_nt": false
+    },
+    "fluxgate_vector_mag3_class": {
+      "rss_nt": 5.076567738147498,
+      "monte_carlo_rms_nt": 5.0701716202933556,
+      "monte_carlo_p95_nt": 9.919950207292757,
+      "architecture_only_rss_nt": 5.027070717624729,
+      "common_allowance_nt": 0.0,
+      "meets_0p1_nt": false
+    },
+    "fluxgate_total_field_mag3_class": {
+      "rss_nt": 0.8783734968679326,
+      "monte_carlo_rms_nt": 0.8765334083681716,
+      "monte_carlo_p95_nt": 1.717629191309889,
+      "architecture_only_rss_nt": 0.5209990403062178,
+      "common_allowance_nt": 0.0,
+      "meets_0p1_nt": false
+    },
+    "allowance_note": "A common residual allowance exists only if architecture-only RSS is below 0.1 nT; otherwise the requirement cannot be met by common-term reduction alone"
+  }
+}

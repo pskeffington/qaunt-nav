@@ -1,0 +1,18 @@
+id,assumption,nominal,range_tested,basis,verification_action,milestone
+A01,Earth field magnitude at survey site,50 uT,25 to 65 uT,typical mid-latitude value; provisional,Measure with reference magnetometer at site,M05
+A02,Fluorescence quantum yield of NV ensemble,0.7,0.5 to 0.8,assumed; not retrieved,Measure fluorescence yield and saturation in M04,M04
+A03,Collection and detection efficiency,0.05,0.01 to 0.2,assumed optical design value,Calibrate with known photon source in M04,M04
+A04,Fraction of laser power absorbed by NV ensemble,0.5,0.5 to 0.8,assumed,Measure transmitted power in M04,M04
+A05,Green laser wall-plug efficiency,0.05,0.03 to 0.10,assumed; device-specific,Replace with vendor data at G-M02,M02
+A06,ODMR FWHM and contrast operating point,0.3 MHz and 0.03,0.1 to 1 MHz; 0.01 to 0.1,assumed; typical ensemble range,Measure ODMR in M04,M04
+A07,NV strain E,4 to 11 MHz,unknown per diamond,single-study range (Acosta et al. 2010),Measure zero-field splitting per diamond,M04
+A08,dE/dT for NV strain,-0.4 kHz/K,unknown; one sample,single sample S8 (Acosta et al. 2010),Measure dE/dT across diamonds and temperatures,M04
+A09,Platform example current loop,20 A through 75 mm square loop,5 to 40 A; 50 to 100 mm,chosen to be consistent with 350 nT at 0.4 m literature value,Measure motor and battery currents and fields on platform,M04
+A10,Rb-87 gyromagnetic ratio via Lande approximation,7.007 Hz/nT,literature value to be confirmed,computed from g_J and g_F,Confirm against literature value in M03,M03
+A11,Rb spin-exchange cross section,1.9e-18 m2,order of magnitude,assumed for SERF crossover estimate only,Confirm from literature in M03,M03
+A12,Alkali atomic density at 400 K,1e13 cm-3,1e12 to 1e14 cm-3,assumed for projection-noise illustration only,Measure with cell temperature and absorption in M04,M04
+A13,Hover power scaling exponent,1.5 (ideal),1.0 to 1.5,ideal momentum theory; real rotor losses lower the exponent,Measure hover power vs mass on platform in M05,M05
+A14,Fraction of endurance driven by hover,1.0,0.7 to 1.0,conservative assumption,Measure energy use per mission phase in M05,M05
+A15,Survey line spacing for mission timing,10 m,5 to 20 m,assumed for illustration,Set by survey design in M05,M05
+A16,Survey measurement bandwidth,10 Hz,1 to 100 Hz,assumed; depends on speed and ground resolution,Set by survey design in M05,M05
+A17,Survey noise limits from literature,1 to 10 nT rms,as cited,Parvar 2016; Sterligov and Cherkasov 2016; Tuck et al. 2018; Kaneko et al. 2011 (cited in Tuck et al. 2021),Confirm specific limit with the survey client,M05

@@ -1,0 +1,22 @@
+record_id,record_class,item,metric,unit,value,status,source
+B01,zero_field_atomic_vendor,QZFM Gen-3 dual-axis noise 3-100 Hz upper bound,sensitivity,fT/sqrt(Hz),15,VERIFIED_VENDOR,https://quspin.com/products-qzfm
+B02,zero_field_atomic_vendor,QZFM Gen-3 total power,power,W,5,VERIFIED_VENDOR,https://quspin.com/products-qzfm
+B03,zero_field_atomic_vendor,QZFM Gen-3 electronics volume 3.1 x 11.0 x 16.5 cm,volume,cm3,563,VERIFIED_VENDOR,https://quspin.com/products-qzfm
+B04,zero_field_atomic_vendor,QZFM Gen-3 dynamic range plus or minus,field_range,nT,5,VERIFIED_VENDOR,https://quspin.com/products-qzfm
+B05,zero_field_atomic_preprint,QZFM reliable background-field limit,field_limit,nT,2,VERIFIED_PREPRINT,arXiv:2408.02941
+B06,potassium_scalar_vendor,GEM GSMP-35U sensor plus electronics mass,mass,g,1000,VERIFIED_VENDOR,https://www.gemsys.ca/uav-magnetometers/
+B07,potassium_scalar_vendor,GEM GSMP-35U sensitivity at 1 Hz,sensitivity,pT/sqrt(Hz),0.2,VERIFIED_VENDOR,https://www.gemsys.ca/uav-magnetometers/
+B08,potassium_scalar_publication,GEM GSMP-35u typical power,power,W,12,VERIFIED_PUBLICATION,doi:10.3390/RS13040649
+B09,cesium_scalar_publication,Cs scalar sensor MFAM sensitivity,sensitivity,pT/sqrt(Hz),7,VERIFIED_PUBLICATION,doi:10.3390/RS13040649
+B10,cesium_scalar_publication,Cs scalar sensor MFAM mass,mass,g,230,VERIFIED_PUBLICATION,doi:10.3390/RS13040649
+B11,cesium_scalar_publication,Cs scalar sensor MFAM power upper bound of 1-2 W,power,W,2,VERIFIED_PUBLICATION,doi:10.3390/RS13040649
+B12,rubidium_scalar_publication,Rb scalar sensor QTFM sensitivity,sensitivity,pT/sqrt(Hz),1,VERIFIED_PUBLICATION,doi:10.3390/RS13040649
+B13,rubidium_scalar_publication,Rb scalar sensor QTFM mass,mass,g,150,VERIFIED_PUBLICATION,doi:10.3390/RS13040649
+B14,rubidium_scalar_publication,Rb scalar sensor QTFM power,power,W,2,VERIFIED_PUBLICATION,doi:10.3390/RS13040649
+B15,lab_spin_exchange_free_gradiometer,K SERF gradiometer sensitivity 0.45 cm3 shielded,sensitivity,aT/sqrt(Hz),160,VERIFIED_PUBLICATION,doi:10.1063/1.3491215
+B16,lab_mems_alkali_cell,MEMS alkali SERF sensitivity 6 mm3 shielded,sensitivity,fT/sqrt(Hz),70,VERIFIED_PUBLICATION,doi:10.1038/nphoton.2007.201
+B17,lab_nv_ensemble_ac,NV ensemble photon-shot-noise-limited ac sensitivity 8.5e-4 mm3,sensitivity,pT/sqrt(Hz),0.9,VERIFIED_PUBLICATION,doi:10.1103/PhysRevX.5.041001
+B18,lab_nv_ensemble_dc,NV ensemble DC sensitivity with flux guide upper end of 2.6-6,sensitivity,pT/sqrt(Hz),6,VERIFIED_PUBLICATION,doi:10.1103/PhysRevApplied.15.064075
+B19,nv_portable_preprint,Integrated portable NV magnetometer sensitivity,sensitivity,pT/sqrt(Hz),344,VERIFIED_PREPRINT,arXiv:2012.01053
+B20,nv_fiber_coupled_citation,Fiber-coupled unshielded NV sensitivity,sensitivity,pT/sqrt(Hz),30,CITED_ONLY,Phys Rev Applied 19 044042 (2023) DOI not retrieved
+B21,nv_zero_field_publication,NV zero-field ensemble noise floor,sensitivity,pT/sqrt(Hz),250,VERIFIED_PUBLICATION,doi:10.1103/PhysRevApplied.11.064068

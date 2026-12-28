@@ -1,0 +1,9 @@
+{
+  "numpy": "2.5.4",
+  "python": "3.12.3",
+  "trials": 40,
+  "seed": 20261227,
+  "grid_spacing_m": 2.0,
+  "part": "architectures",
+  "estimator_consistency": "scalar estimator is the projection of the vector estimator"
+}

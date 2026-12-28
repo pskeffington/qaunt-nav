@@ -1,0 +1,149 @@
+{
+  "schema": "architecture-config-v1",
+  "environment": {
+    "inclination_deg": 60.0,
+    "field_t": 5e-05,
+    "attitude_halfwidth_deg": 10.0,
+    "dead_zone_samples": 200000,
+    "monte_carlo_samples": 200000,
+    "seed": 20261227,
+    "measurement_bandwidth_hz": 10.0,
+    "common_terms": {
+      "platform_residual_t": 5e-10,
+      "diurnal_residual_t": 5e-10,
+      "vibration_gradient_t_per_m": 1e-08,
+      "vibration_displacement_m": 0.001
+    }
+  },
+  "architectures": {
+    "rb87_scalar_qtfm_class": {
+      "role": "primary engineering candidate (Earth-field scalar, Rb-87 vapour)",
+      "noise_density_t_per_rthz": 1e-12,
+      "measurement_bandwidth_hz": 10.0,
+      "heading_amplitude_t": 1.5e-09,
+      "polar_dead_zone_deg": 0.0,
+      "equatorial_dead_zone_deg": 7.0,
+      "absolute_scale_residual_t": 5e-11,
+      "thermal_coefficient_t_per_k": 1e-10,
+      "thermal_residual_k": 0.5,
+      "calibration_residual_t": 1e-10,
+      "attitude_sigma_rad": 0.0,
+      "mount_axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mass_g": 150.0,
+      "power_w": 2.0,
+      "cost_usd": null,
+      "basis": {
+        "noise_density_t_per_rthz": "MANUFACTURER_SPEC_VIA_PUBLISHED_TABLE doi:10.3390/rs13040649 Table 2 (1 pT/rtHz, bandwidth not stated)",
+        "heading_amplitude_t": "MANUFACTURER_SPEC_VIA_PUBLISHED_TABLE (plus or minus 1.5 nT); cosine-2-theta shape is ESTIMATE",
+        "polar_dead_zone_deg": "MANUFACTURER_SPEC_VIA_PUBLISHED_TABLE (none listed)",
+        "equatorial_dead_zone_deg": "MANUFACTURER_SPEC_VIA_PUBLISHED_TABLE (plus or minus 7 deg); definition ESTIMATE",
+        "absolute_scale_residual_t": "ESTIMATE after calibration; uncalibrated Land\u00e9-based scale risk in results/uncalibrated_scale_risks.csv",
+        "thermal_coefficient_t_per_k": "ESTIMATE placeholder; no manufacturer thermal specification retrieved",
+        "thermal_residual_k": "ESTIMATE",
+        "calibration_residual_t": "ESTIMATE",
+        "mass_g": "MANUFACTURER_SPEC_VIA_PUBLISHED_TABLE (unit mass; head-only mass not documented)",
+        "power_w": "MANUFACTURER_SPEC_VIA_PUBLISHED_TABLE (2 W)",
+        "cost_usd": "NOT_AVAILABLE (quote required)"
+      }
+    },
+    "nv_ensemble_scalar": {
+      "role": "experimental quantum research candidate (four-family total-field estimator)",
+      "noise_density_t_per_rthz": 1.37e-11,
+      "measurement_bandwidth_hz": 10.0,
+      "heading_amplitude_t": 0.0,
+      "polar_dead_zone_deg": 0.0,
+      "equatorial_dead_zone_deg": 0.0,
+      "absolute_scale_residual_t": 5e-11,
+      "thermal_coefficient_t_per_k": 4.08e-08,
+      "thermal_residual_k": 0.005,
+      "calibration_residual_t": 5e-11,
+      "attitude_sigma_rad": 0.0,
+      "mount_axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mass_g": 95.0,
+      "power_w": 2.0,
+      "cost_usd": null,
+      "basis": {
+        "noise_density_t_per_rthz": "DERIVED from M01 photon chain (nominal, 1.5 W laser) x 3 for 14N hyperfine lines (see simulations/run_architecture_comparison.py consistency check)",
+        "heading_amplitude_t": "ESTIMATE (no heading term modelled; strain-orientation dependence not characterised)",
+        "thermal_coefficient_t_per_k": "DERIVED from Acosta et al. (2010) E = 4 MHz and dE/dT = -0.4 kHz/K for one sample; generality ESTIMATE",
+        "absolute_scale_residual_t": "ESTIMATE after in-situ calibration; literature g uncertainty gives 7.5 nT uncalibrated",
+        "thermal_residual_k": "ESTIMATE (requires control to a few mK or calibrated E(T))",
+        "mass_g": "ESTIMATE (v0.1.0 allocation)",
+        "power_w": "ESTIMATE (laser 0.8 W plus 1.2 W other electronics)",
+        "cost_usd": "NOT_AVAILABLE"
+      }
+    },
+    "fluxgate_vector_mag3_class": {
+      "role": "conventional experimental control (three-axis fluxgate, vector)",
+      "noise_density_t_per_rthz": 1.2e-11,
+      "measurement_bandwidth_hz": 10.0,
+      "heading_amplitude_t": 0.0,
+      "polar_dead_zone_deg": 0.0,
+      "equatorial_dead_zone_deg": 0.0,
+      "absolute_scale_residual_t": 3e-10,
+      "thermal_coefficient_t_per_k": 6e-10,
+      "thermal_residual_k": 0.5,
+      "calibration_residual_t": 3e-10,
+      "attitude_sigma_rad": 0.0001,
+      "mount_axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mass_g": 100.0,
+      "power_w": 0.45,
+      "cost_usd": null,
+      "basis": {
+        "noise_density_t_per_rthz": "MANUFACTURER_SPEC (AAC Clyde Space MAG-3: 12 pT rms/rtHz at 1 Hz; 10 Hz value not stated)",
+        "thermal_coefficient_t_per_k": "MANUFACTURER_SPEC (zero shift with temperature plus or minus 0.6 nT/degC)",
+        "mass_g": "MANUFACTURER_SPEC (100 g)",
+        "power_w": "MANUFACTURER_SPEC (30 mA at 15 to 34 V; 0.45 W at 15 V, 1.02 W at 34 V)",
+        "absolute_scale_residual_t": "ESTIMATE (three-axis calibration residual)",
+        "calibration_residual_t": "ESTIMATE",
+        "thermal_residual_k": "ESTIMATE",
+        "attitude_sigma_rad": "ESTIMATE (sweep 1e-5 to 1e-3 rad)",
+        "cost_usd": "NOT_AVAILABLE"
+      }
+    },
+    "fluxgate_total_field_mag3_class": {
+      "role": "control variant: same three-axis fluxgate used as total-field magnitude (attitude-insensitive)",
+      "noise_density_t_per_rthz": 1.2e-11,
+      "measurement_bandwidth_hz": 10.0,
+      "heading_amplitude_t": 0.0,
+      "polar_dead_zone_deg": 0.0,
+      "equatorial_dead_zone_deg": 0.0,
+      "absolute_scale_residual_t": 3e-10,
+      "thermal_coefficient_t_per_k": 6e-10,
+      "thermal_residual_k": 0.5,
+      "calibration_residual_t": 3e-10,
+      "attitude_sigma_rad": 0.0,
+      "mount_axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mass_g": 100.0,
+      "power_w": 0.45,
+      "cost_usd": null,
+      "basis": {
+        "noise_density_t_per_rthz": "MANUFACTURER_SPEC (AAC Clyde Space MAG-3: 12 pT rms/rtHz at 1 Hz; 10 Hz value not stated)",
+        "thermal_coefficient_t_per_k": "MANUFACTURER_SPEC (zero shift with temperature plus or minus 0.6 nT/degC)",
+        "mass_g": "MANUFACTURER_SPEC (100 g)",
+        "power_w": "MANUFACTURER_SPEC (30 mA at 15 to 34 V; 0.45 W at 15 V, 1.02 W at 34 V)",
+        "absolute_scale_residual_t": "ESTIMATE (three-axis calibration residual; scale and orthogonality)",
+        "calibration_residual_t": "ESTIMATE",
+        "thermal_residual_k": "ESTIMATE",
+        "attitude_sigma_rad": "NOT_APPLICABLE (magnitude of components is attitude-insensitive to first order)",
+        "cost_usd": "NOT_AVAILABLE"
+      }
+    }
+  }
+}

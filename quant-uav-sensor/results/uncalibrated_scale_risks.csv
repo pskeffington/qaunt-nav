@@ -1,0 +1,4 @@
+risk,architecture,relative,field_nt
+Rb-87 Landé-based scale with Cs-analogue offset (0.129 %),rb87_scalar_qtfm_class,0.00129,64.5
+NV free-electron g used instead of literature g=2.0028,nv_ensemble_scalar,0.00024006942297050138,12.003471148525069
+NV literature g uncertainty (2.0028 plus or minus 0.0003),nv_ensemble_scalar,0.0001497902935889754,7.489514679448771

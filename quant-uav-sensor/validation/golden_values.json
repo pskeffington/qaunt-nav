@@ -1,0 +1,16 @@
+{
+  "rb87_single_trial_grid_rms_m": 15.277461,
+  "tests_note": "golden values for regression; regenerate only with a documented change",
+  "rb87_horizontal_10deg": 0.159895,
+  "budget_rss_nt": {
+    "rb87_scalar_qtfm_class": 0.762722,
+    "nv_ensemble_scalar": 0.740671,
+    "fluxgate_vector_mag3_class": 5.076568,
+    "fluxgate_total_field_mag3_class": 0.878373
+  },
+  "reproduction_summary": {
+    "PASS": 34,
+    "FAIL": 0,
+    "CORRECTED": 3
+  }
+}

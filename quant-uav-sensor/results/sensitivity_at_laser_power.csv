@@ -1,0 +1,10 @@
+operating_point,scenario,laser_power_w,photon_rate_per_s,sensitivity_t_per_rthz
+narrow_high_contrast,pessimistic,1.5,301291876567431.2,1.5219850829942713e-12
+narrow_high_contrast,nominal,1.5,3515071893286697.0,4.4559160605620663e-13
+narrow_high_contrast,optimistic,1.5,5.142048026750827e+16,1.1650271404573347e-13
+moderate,pessimistic,1.5,301291876567431.2,1.5645804979654556e-11
+moderate,nominal,1.5,3515071893286697.0,4.580622666295022e-12
+moderate,optimistic,1.5,5.142048026750827e+16,1.197632462976556e-12
+broad_low_contrast,pessimistic,1.5,301291876567431.2,5.2152683265515186e-11
+broad_low_contrast,nominal,1.5,3515071893286697.0,1.5268742220983404e-11
+broad_low_contrast,optimistic,1.5,5.142048026750827e+16,3.992108209921854e-12

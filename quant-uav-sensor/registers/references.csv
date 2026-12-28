@@ -1,0 +1,24 @@
+id,citation_key,identifier,grade,used_in
+R01,Acosta2010,doi:10.1103/PhysRevLett.104.070801,V (DOI constructed from verified fields),M01 sections 1 and 4
+R02,Barry2020,doi:10.1103/RevModPhys.92.015004,V,M00 section 2
+R03,Budker2007,doi:10.1038/nphys566,C (DOI recalled),M00 section 3
+R04,Dang2010,doi:10.1063/1.3491215,V,M00 section 3; baselines
+R05,Degen2017,doi:10.1103/RevModPhys.89.035002,V,M00 section 2
+R06,Happer1973,doi:10.1103/PhysRevLett.31.273 (DOI recalled),C,M00 section 3
+R07,Muradogu2025,arXiv:2504.08167,P,M00 section 6
+R08,Munn2023,doi:10.1103/PhysRevApplied.19.044042 (DOI pattern not retrieved),C,M00 section 2
+R09,Shah2007,doi:10.1038/nphoton.2007.201,V,M00 section 3
+R10,Stuerner2020,arXiv:2012.01053,P,M00 section 2
+R11,Tuck2021,doi:10.5194/gi-10-101-2021,V in part,M00 section 5
+R12,Tuck2020preprint,doi:10.5194/gi-2020-38,P,M00 section 5
+R13,vanderMeer2025,TU Delft repository thesis,V,M00 section 5
+R14,Wolf2015,doi:10.1103/PhysRevX.5.041001,V,M00 section 2
+R15,Zhang2021,doi:10.1103/PhysRevApplied.15.064075,V,M00 section 2
+R16,Zheng2019,doi:10.1103/PhysRevApplied.11.064068,V,M00 section 2
+R17,RemoteSensing2021,doi:10.3390/RS13040649,V (authors not retrieved),baselines; M02 section 3
+R18,QuSpin_QZFM_Gen3,https://quspin.com/products-qzfm,V (vendor page),baselines
+R19,GEM_GSMP35U,https://www.gemsys.ca/uav-magnetometers/,V (vendor page),baselines
+R20,QuSpin_TUCAN_arXiv2408.02941,arXiv:2408.02941,V (title and 2 nT limit),baselines
+R21,SandboxAQ2025_press,press release July 2025,P,M00 section 6
+R22,Lockheed_patents,US 10408890 B2; US 10408889 B2; US 10168393 B2,V (titles); assignee partly not shown,M00 section 7
+R23,patent_identifiers_from_URL,US 11841404; US 11226381; US 12153106,P (identifiers from URLs),M00 section 7

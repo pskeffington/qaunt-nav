@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "measurement-v1",
+  "title": "Measurement record (Python-Rust contract, schema version measurement-v1)",
+  "type": "object",
+  "required": ["schema_version", "record_id", "sensor_id", "architecture", "time_utc", "time_source", "field_kind", "field_t", "unit", "standard_uncertainty_t", "uncertainty_distribution", "coverage_factor", "status", "calibration_id", "config_sha256"],
+  "properties": {
+    "schema_version": {"const": "measurement-v1"},
+    "record_id": {"type": "string", "minLength": 1},
+    "sensor_id": {"type": "string", "minLength": 1},
+    "architecture": {"type": "string", "minLength": 1},
+    "time_utc": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d{1,9})?Z$"},
+    "time_source": {"enum": ["GNSS_PPS", "LOCAL_MONOTONIC"]},
+    "field_kind": {"enum": ["total", "vector"]},
+    "field_t": {"oneOf": [{"type": "number"}, {"type": "array", "items": {"type": "number"}, "minItems": 3, "maxItems": 3}]},
+    "unit": {"enum": ["T", "nT", "pT"]},
+    "standard_uncertainty_t": {"type": "number", "minimum": 0},
+    "uncertainty_distribution": {"enum": ["normal", "uniform", "rectangular", "t"]},
+    "coverage_factor": {"type": "number", "exclusiveMinimum": 0},
+    "status": {"enum": ["OK", "DEAD_ZONE", "DROPOUT", "SATURATED", "UNSYNCHRONIZED"]},
+    "calibration_id": {"type": "string"},
+    "config_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  },
+  "additionalProperties": false
+}

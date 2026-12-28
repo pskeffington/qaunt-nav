@@ -1,0 +1,14 @@
+record_id,architecture,subsystem,power_w,mass_g,volume_cm3,cost_usd,status,basis
+N01,nv_primary,Optical excitation green laser module and driver,1.5,20,15,110,ALLOCATION_UNVERIFIED,design allocation not a component specification
+N02,nv_primary,Microwave source and amplifier,1.0,15,10,70,ALLOCATION_UNVERIFIED,design allocation not a component specification
+N03,nv_primary,Detection and digital control electronics,1.0,25,30,130,ALLOCATION_UNVERIFIED,design allocation not a component specification
+N04,nv_primary,Bias field and temperature sensing,0.2,8,5,30,ALLOCATION_UNVERIFIED,design allocation not a component specification
+N05,nv_primary,Diamond sensor and mount,0.0,2,2,80,ALLOCATION_UNVERIFIED,design allocation not a component specification
+N06,nv_primary,Optics filters and collection,0.0,10,10,40,ALLOCATION_UNVERIFIED,design allocation not a component specification
+N07,nv_primary,Housing and thermal path,0.0,15,15,20,ALLOCATION_UNVERIFIED,design allocation not a component specification
+V01,alkali_scalar,Alkali cell with heater and thermal isolation,1.0,20,15,150,ALLOCATION_UNVERIFIED,design allocation not a component specification
+V02,alkali_scalar,Pump and probe VCSEL with driver,0.2,8,5,60,ALLOCATION_UNVERIFIED,design allocation not a component specification
+V03,alkali_scalar,Bias coils for Earth-field scalar operation,0.2,12,15,30,ALLOCATION_UNVERIFIED,design allocation not a component specification
+V04,alkali_scalar,Photodetection and frequency electronics,1.0,30,30,150,ALLOCATION_UNVERIFIED,design allocation not a component specification
+V05,alkali_scalar,Temperature and digital control,0.4,15,15,80,ALLOCATION_UNVERIFIED,design allocation not a component specification
+V06,alkali_scalar,Housing and optics,0.0,15,10,30,ALLOCATION_UNVERIFIED,design allocation not a component specification
