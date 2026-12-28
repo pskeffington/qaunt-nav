@@ -1,0 +1,35 @@
+architecture,term,distribution,standard_uncertainty_nt,variance_share,basis
+rb87_scalar_qtfm_class,sensor_noise_10Hz,normal,0.0031622776601683794,1.718965818981014e-05,density x sqrt(bandwidth)
+rb87_scalar_qtfm_class,heading_residual_after_mean_calibration,normal,0.2581378189846332,0.11454351698468988,cos(2 alpha) model over attitude envelope
+rb87_scalar_qtfm_class,absolute_scale_residual,normal,0.05,0.004297414547452535,ESTIMATE after calibration; uncalibrated Landé-based scale risk in results/uncalibrated_scale_risks.csv
+rb87_scalar_qtfm_class,thermal_drift,normal,0.05,0.004297414547452535,coefficient x residual temperature
+rb87_scalar_qtfm_class,calibration_residual,normal,0.1,0.01718965818981014,ESTIMATE
+rb87_scalar_qtfm_class,platform_interference_residual,normal,0.5,0.42974145474525355,ESTIMATE after compensation (to be measured in M04)
+rb87_scalar_qtfm_class,diurnal_residual_after_base_correction,normal,0.5,0.42974145474525355,ESTIMATE; quiet-day variation tens of nT (verified source)
+rb87_scalar_qtfm_class,vibration_gradient_error,normal,0.01,0.00017189658189810142,gradient x displacement (ESTIMATE)
+rb87_scalar_qtfm_class,TOTAL_RSS,combined,0.7627221863759722,1.0,root-sum-square of independent terms
+nv_ensemble_scalar,sensor_noise_10Hz,normal,0.043323203944306804,0.0034212983799097657,density x sqrt(bandwidth)
+nv_ensemble_scalar,absolute_scale_residual,normal,0.05,0.0045571132984039715,ESTIMATE after in-situ calibration; literature g uncertainty gives 7.5 nT uncalibrated
+nv_ensemble_scalar,thermal_drift,normal,0.20400000000000001,0.07585953081055188,coefficient x residual temperature
+nv_ensemble_scalar,calibration_residual,normal,0.05,0.0045571132984039715,
+nv_ensemble_scalar,platform_interference_residual,normal,0.5,0.45571132984039714,ESTIMATE after compensation (to be measured in M04)
+nv_ensemble_scalar,diurnal_residual_after_base_correction,normal,0.5,0.45571132984039714,ESTIMATE; quiet-day variation tens of nT (verified source)
+nv_ensemble_scalar,vibration_gradient_error,normal,0.01,0.00018228453193615886,gradient x displacement (ESTIMATE)
+nv_ensemble_scalar,TOTAL_RSS,combined,0.7406705745471465,1.0,root-sum-square of independent terms
+fluxgate_vector_mag3_class,sensor_noise_10Hz,normal,0.03794733192202056,5.587558989489958e-05,density x sqrt(bandwidth)
+fluxgate_vector_mag3_class,attitude_error_orthogonal_to_field,normal,5.0,0.9700623245642286,|B| x sigma_attitude
+fluxgate_vector_mag3_class,absolute_scale_residual,normal,0.3,0.0034922243684312225,ESTIMATE (three-axis calibration residual)
+fluxgate_vector_mag3_class,thermal_drift,normal,0.3,0.0034922243684312225,coefficient x residual temperature
+fluxgate_vector_mag3_class,calibration_residual,normal,0.3,0.0034922243684312225,ESTIMATE
+fluxgate_vector_mag3_class,platform_interference_residual,normal,0.5,0.009700623245642285,ESTIMATE after compensation (to be measured in M04)
+fluxgate_vector_mag3_class,diurnal_residual_after_base_correction,normal,0.5,0.009700623245642285,ESTIMATE; quiet-day variation tens of nT (verified source)
+fluxgate_vector_mag3_class,vibration_gradient_error,normal,0.01,3.880249298256915e-06,gradient x displacement (ESTIMATE)
+fluxgate_vector_mag3_class,TOTAL_RSS,combined,5.076567738147498,1.0,root-sum-square of independent terms
+fluxgate_total_field_mag3_class,sensor_noise_10Hz,normal,0.03794733192202056,0.0018663970759779148,density x sqrt(bandwidth)
+fluxgate_total_field_mag3_class,absolute_scale_residual,normal,0.3,0.11664981724861964,ESTIMATE (three-axis calibration residual; scale and orthogonality)
+fluxgate_total_field_mag3_class,thermal_drift,normal,0.3,0.11664981724861964,coefficient x residual temperature
+fluxgate_total_field_mag3_class,calibration_residual,normal,0.3,0.11664981724861964,ESTIMATE
+fluxgate_total_field_mag3_class,platform_interference_residual,normal,0.5,0.32402727013505456,ESTIMATE after compensation (to be measured in M04)
+fluxgate_total_field_mag3_class,diurnal_residual_after_base_correction,normal,0.5,0.32402727013505456,ESTIMATE; quiet-day variation tens of nT (verified source)
+fluxgate_total_field_mag3_class,vibration_gradient_error,normal,0.01,0.00012961090805402184,gradient x displacement (ESTIMATE)
+fluxgate_total_field_mag3_class,TOTAL_RSS,combined,0.8783734968679326,1.0,root-sum-square of independent terms
